@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<%- include ('partials/head') %>
+<body class="min-h-screen bg-gradient-to-b from-gray-50 via-white to-gray-100 text-gray-800 antialiased">
+  <%- include ('partials/header') %>
+  <main class="max-w-6xl mx-auto px-6 py-16 lg:py-28">
+<a href="/">Go to Home</a>
+  
+
+
+<a href="/add-home" class="inline-flex items-center gap-3 px-4 py-3 rounded-lg border border-gray-100 hover:shadow hover:bg-gray-50 transition">
+<svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 16v.01M12 8a4 4 0 110 8" />
+</svg>
+Add a Home Listing
+</a>
+</div>
+
+
+<!-- Suggested links mimic Amazon categories -->
+<div class="mt-8">
+<h3 class="text-sm text-gray-500 uppercase tracking-wide">Popular sections</h3>
+<ul class="mt-3 grid grid-cols-2 sm:grid-cols-3 gap-2">
+<li><a href="/" class="text-sm hover:underline">Home</a></li>
+<li><a href="/host/add-home" class="text-sm hover:underline">Add Home</a></li>
+<li><a href="#" class="text-sm hover:underline">Experiences</a></li>
+<li><a href="#" class="text-sm hover:underline">Online Experiences</a></li>
+<li><a href="#" class="text-sm hover:underline">Wishlist</a></li>
+<li><a href="#" class="text-sm hover:underline">Travel Guide</a></li>
+</ul>
+</div>
+
+
+</section>
+
+
+<!-- Right: Illustration / Promo card -->
+<aside class="relative">
+<div class="bg-white rounded-2xl p-6 md:p-10 soft-glow border border-red-200">
+
+
+<div class="flex items-start justify-between">
+<div>
+<h2 class="text-xl font-semibold text-red-600">Lost your way?</h2>
+<p class="mt-2 text-gray-600">No worries — our cute travel puppy will guide you back home!</p>
+</div>
+</div>
+
+
+<!-- Puppy Illustration -->
+<div class="mt-8 flex items-center justify-center">
+<svg width="260" height="200" viewBox="0 0 260 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="130" cy="100" r="90" fill="#FFE5E5" stroke="#FFB3B3" stroke-width="4" />
+<ellipse cx="130" cy="130" rx="55" ry="40" fill="white" stroke="#FF6B6B" stroke-width="3" />
+<circle cx="110" cy="110" r="10" fill="#333" />
+<circle cx="150" cy="110" r="10" fill="#333" />
+<path d="M115 140c10 10 30 10 40 0" stroke="#FF6B6B" stroke-width="4" stroke-linecap="round" />
+<path d="M90 75c15 -20 45 -20 60 0" stroke="#FF6B6B" stroke-width="6" stroke-linecap="round" />
+<path d="M170 75c-15 -20 -45 -20 -60 0" stroke="#FF6B6B" stroke-width="6" stroke-linecap="round" />
+</svg>
+</div>
+
+
+<div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+<a href="/" class="block text-center text-sm px-4 py-3 rounded-lg border border-red-200 text-red-600 font-semibold hover:bg-red-50 hover:shadow transition">Home</a>
+<a href="/host/add-home" class="block text-center text-sm px-4 py-3 rounded-lg border border-red-200 text-red-600 font-semibold hover:bg-red-50 hover:shadow transition">Add Home</a>
+</div>
+</div>
+</aside>
+
+
+</div>
+
+
+<!-- Minimal site footer that matches Amazon-ish utility links -->
+<footer class="mt-12 border-t border-gray-100 pt-8 text-sm text-gray-600">
+<div class="flex flex-col sm:flex-row sm:justify-between gap-4">
+<div>© <span id="year"></span> YourStore — All rights reserved.</div>
+<div class="flex gap-4">
+<a href="#" class="hover:underline">Help</a>
+<a href="#" class="hover:underline">Shipping & Returns</a>
+<a href="#" class="hover:underline">Accessibility</a>
+</div>
+</div>
+</footer>
+</main>
+</body>
+</html>

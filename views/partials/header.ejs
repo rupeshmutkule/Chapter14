@@ -1,0 +1,56 @@
+<header class="bg-red-500 text-white shadow-md">
+  <nav class="container mx-auto flex justify-between items-center p-4">
+    
+    <!-- Logo / Title -->
+    <div class="text-xl font-bold">
+      Airbnb
+    </div>
+
+    <!-- Hamburger button -->
+    <button id="menuBtn" class="text-white text-3xl md:hidden focus:outline-none">
+      ☰
+    </button>
+
+    <!-- Menu Items -->
+    <ul
+      id="mobileMenu"
+      class="hidden md:flex md:space-x-4 flex-col md:flex-row mt-4 md:mt-0 bg-red-500 md:bg-transparent p-4 md:p-0 rounded md:rounded-none"
+    >
+      <li>
+        <a href="/" class="<%= currentPage==='index'? 'bg-red-400' : 'hover:bg-red-400' %> py-2 px-4 rounded block transition">
+          airbnb home
+        </a>
+      </li>
+
+      <li>
+        <a href="/homes" class="<%= currentPage==='home'? 'bg-red-400' : 'hover:bg-red-400' %> py-2 px-4 rounded block transition">
+          Home
+        </a>
+      </li>
+
+      <li>
+        <a href="/bookings" class="<%= currentPage==='bookings'? 'bg-red-400' : 'hover:bg-red-400' %> py-2 px-4 rounded block transition">
+          Bookings
+        </a>
+      </li>
+
+      <li>
+        <a href="/host/host-home-list" class="<%= currentPage==='host-home-list'? 'bg-red-400' : 'hover:bg-red-400' %> py-2 px-4 rounded block transition">
+          Host Homes
+        </a>
+      </li>
+
+      <li>
+        <a href="/favourite-list" class="<%= currentPage==='favourite'? 'bg-red-400' : 'hover:bg-red-400' %> py-2 px-4 rounded block transition">
+          Favourite List
+        </a>
+      </li>
+
+      <li>
+        <a href="/host/add-home" class="<%= currentPage==='homeadd'? 'bg-red-400' : 'hover:bg-red-400' %> py-2 px-4 rounded block transition">
+          Add Home
+        </a>
+      </li>
+    </ul>
+  </nav>
+</header>

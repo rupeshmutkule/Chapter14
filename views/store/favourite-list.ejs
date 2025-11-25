@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<%- include ('../partials/head') %>
+
+
+<body>
+  <%- include ('../partials/header') %>
+  
+ <main class="container mx-auto p-8 mt-10 max-w-6xl">
+  <h4 class="text-5xl font-bold text-center mb-10 text-red-600">
+    Welcome to Your Favourites
+  </h4>
+
+ <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6">
+
+  <% registeredHomes.forEach(home => { %>
+    <div class="bg-white border border-gray-200 rounded-md p-4 hover:shadow-lg transition cursor-pointer">
+
+      <!-- Amazon-style image box -->
+      <div class="w-full h-40 flex items-center justify-center bg-white p-3">
+        <img 
+          src="https://images.squarespace-cdn.com/content/v1/58d20ca11b10e3c76bc30efc/1568753090863-Y2VO3BP2Q5NKJ0OYHNWY/Tacoma+Tiny+Home+Modern+Home+Design.jpg" 
+          alt="<%= home.houseName %>"
+          class="h-40 w-40"
+        >
+      </div>
+
+      <!-- Content -->
+      <div class="mt-3 space-y-1">
+
+        <!-- Title like Amazon (2 line clamp) -->
+        <h3 class="text-sm font-medium text-gray-900 line-clamp-2">
+          <%= home.houseName %>
+        </h3>
+
+        <!-- Rating -->
+        <div class="flex items-center text-yellow-500 text-sm">
+          ⭐ <span class="ml-1 text-gray-700"><%= home.ratings %></span>
+        </div>
+
+        <!-- Price -->
+        <p class="text-xl font-bold text-black">
+          ₹ <%= home.price %>
+        </p>
+
+        <!-- Location (Amazon-style small subtext) -->
+        <p class="text-xs text-gray-500">
+          <%= home.location %>
+        </p>
+
+        <!-- Optional Amazon-style delivery text -->
+        <button class="bg-green-300 p-2 cursor-grab">Book</button>
+
+      </div>
+    </div>
+  <% }) %>
+
+</div>
+
+</main>
+
+</body>
+
+</html>
